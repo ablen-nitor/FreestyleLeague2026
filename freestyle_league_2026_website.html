@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Freestyle League 2026</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+    }
+    header {
+      background: #1f1f1f;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 3px solid #00ffcc;
+    }
+    header h1 {
+      margin: 0;
+      color: #00ffcc;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #111;
+      border-bottom: 2px solid #00ffcc;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 15px 25px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: #00ffcc;
+      color: #111;
+      transform: translateY(-5px);
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #00ffcc;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .scratch-projects iframe {
+      width: 100%;
+      height: 400px;
+      margin-bottom: 30px;
+      border: 2px solid #00ffcc;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .scratch-projects iframe:hover {
+      transform: scale(1.05) rotate(2deg);
+    }
+    .buttons {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .buttons a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 25px;
+      background: #00ffcc;
+      color: #111;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: all 0.3s;
+    }
+    .buttons a:hover {
+      background: #22c55e;
+      color: #fff;
+      transform: translateY(-5px) scale(1.1);
+    }
+    .leaderboard {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      text-align: center;
+    }
+    .leaderboard div {
+      background: #222;
+      padding: 20px;
+      margin: 10px;
+      border-radius: 10px;
+      flex: 1 1 200px;
+      transition: transform 0.3s;
+    }
+    .leaderboard div:hover {
+      transform: scale(1.05);
+      background: #00ffcc;
+      color: #111;
+    }
+    .format-section {
+      background: #111;
+      padding: 20px;
+      margin: 20px auto;
+      border-radius: 10px;
+      border: 2px solid #00ffcc;
+      max-width: 900px;
+    }
+    .format-section h3 {
+      margin-bottom: 15px;
+      color: #22c55e;
+    }
+    .format-section ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      line-height: 1.6;
+    }
+    .news-section {
+      background: #111;
+      padding: 20px;
+      margin: 40px auto;
+      border-radius: 10px;
+      border: 2px solid #00ffcc;
+      max-width: 900px;
+    }
+    .news-section h3 {
+      color: #22c55e;
+      margin-bottom: 15px;
+    }
+    .news-item {
+      background: #222;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+      transition: transform 0.3s;
+    }
+    .news-item:hover {
+      transform: scale(1.02);
+      background: #00ffcc;
+      color: #111;
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      border-top: 3px solid #00ffcc;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Freestyle League 2026</h1>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#projects">Projects</a>
+  <a href="#leaderboard">Leaderboard</a>
+  <a href="#about">About</a>
+  <a href="#format">Format</a>
+  <a href="#news">News</a>
+</nav>
+
+<section id="home">
+  <h2>Welcome to the Freestyle League 2026</h2>
+  <p style="text-align:center; font-size: 18px;">Explore the best freestyle Scratch projects from top creators around the world!</p>
+</section>
+
+<section id="projects">
+  <h2>Featured Projects</h2>
+  <div class="scratch-projects">
+    <iframe src="https://scratch.mit.edu/projects/1255968241/embed" allowfullscreen></iframe>
+    <iframe src="https://scratch.mit.edu/projects/1256919487/embed" allowfullscreen></iframe>
+  </div>
+  <div class="buttons">
+    <a href="https://scratch.mit.edu/projects/1255968241/" target="_blank" style="color:#00ffcc; text-decoration:underline;">Visit Scratch Project 1</a>
+    <a href="https://scratch.mit.edu/projects/1256919487/" target="_blank" style="color:#00ffcc; text-decoration:underline;">Visit Scratch Project 2</a>
+  </div>
+</section>
+
+<section id="leaderboard">
+  <h2>Top Freestylers</h2>
+  <div class="leaderboard">
+    <div>
+      <h3>Not Started</h3>
+      <p>Score: 0</p>
+    </div>
+    <div>
+      <h3>Not Started</h3>
+      <p>Score: 0</p>
+    </div>
+    <div>
+      <h3>Not Started</h3>
+      <p>Score: 0</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About the League</h2>
+  <p style="text-align:center; font-size: 18px;">Freestyle League 2026 is a Scratch coding competition celebrating creativity, animation, and programming skills. Join our studio, submit your projects, and compete with the best!</p>
+</section>
+
+<section id="format">
+  <h2>Competition Format</h2>
+  <div class="format-section">
+    <h3>FORMAT: ROUND SYSTEM</h3>
+    <ul>
+      <li>In this event, the round system will be fair for all participants.</li>
+      <li>There will be 30 teams/players.</li>
+      <li>The first round is a warm-up called the league phase; top 25 teams advance.</li>
+      <li>Round 1: 7-week project creation with 7 prompts, one per week.</li>
+      <li>After Round 1, results are processed over 1.5 weeks of rest.</li>
+      <li>Rating system: W = 3p, M = 1p, L = 0p.</li>
+      <li>Tiebreaks: Only for bottom 5 teams if needed.</li>
+      <li>Round 2: 10 teams eliminated; new prompt given before the deadline; best score = 9; 15 teams remain after 2 weeks + 1 week processing.</li>
+      <li>Round 3: 1-week game jam; 3 teams eliminated; 12 teams remain.</li>
+      <li>Round 4: 12 teams compete; 4 qualify for 3-week jam; results faster than usual.</li>
+      <li>Finale: 4 teams compete in 4-5 week game jam; results announced at end of first split.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="news">
+  <h2>News & Highlights</h2>
+  <div class="news-section">
+    <div class="news-item">
+      <h3>League Kickoff Announced!</h3>
+      <p>The Freestyle League 2026 has officially started! Get ready for the first round prompts and showcase your Scratch projects.</p>
+    </div>
+    <div class="news-item">
+      <h3>Highlight: Featured Project of the Week</h3>
+      <p>Check out the amazing creations from our top participants and get inspired for your next project!</p>
+    </div>
+    <div class="news-item">
+      <h3>Registration Reminder</h3>
+      <p>Make sure to submit your Scratch username to participate and receive updates about the events.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Freestyle League | Scratch Studio
+</footer>
+
+</body>
+</html>
